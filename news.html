@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>News &amp; Advisories | Pamantasan ng Lungsod ng Pasig</title>
+  <meta name="description" content="Recent stories, verified 2026 licensure exam results and topnotchers, and official campus advisories at Pamantasan ng Lungsod ng Pasig.">
+  <meta name="theme-color" content="#0A5C2B">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/plp-seal.webp" type="image/webp">
+  <meta property="og:title" content="News &amp; Advisories | Pamantasan ng Lungsod ng Pasig">
+  <meta property="og:description" content="Verified 2026 board exam milestones and active campus office advisories.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/news-let.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <aside class="side-dock" id="side-dock" aria-label="Government info, Philippine time, and display theme">
+    <button type="button" class="side-dock__tab" id="side-dock-tab" aria-expanded="false" aria-controls="side-dock-panel">
+      <svg class="side-dock__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      <span class="side-dock__tab-text">GOVPH</span>
+    </button>
+    <div class="side-dock__panel" id="side-dock-panel">
+      <div class="side-dock__gov">
+        <a class="gov-badge" href="https://www.gov.ph" target="_blank" rel="noopener noreferrer">GOVPH</a>
+        <span class="side-dock__country">Republic of the Philippines</span>
+      </div>
+      <div class="side-dock__row">
+        <span class="side-dock__label">Philippine Standard Time</span>
+        <time class="side-dock__val" id="pst-clock" datetime="2026-12-13T15:30:00+08:00">Dec 13, 2026, 3:30 PM</time>
+      </div>
+      <div class="side-dock__row">
+        <span class="side-dock__label">Portal Visits</span>
+        <span class="side-dock__val">3,780 Today</span>
+        <span class="side-dock__sub">3,199,003 All-Time Visits</span>
+      </div>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false">
+        <span id="theme-toggle-label">Dark Mode</span>
+      </button>
+    </div>
+  </aside>
+
+  <header class="site-header" id="top">
+    <div class="header-masthead">
+      <div class="container header-masthead__inner">
+        <a class="brand" href="index.html">
+          <img src="assets/plp-seal.webp" alt="" class="brand__seal" width="50" height="50" decoding="async">
+          <span class="brand__text">
+            <span class="brand__title">PAMANTASAN NG LUNGSOD NG PASIG</span>
+            <span class="brand__subtitle">University of Pasig City</span>
+          </span>
+        </a>
+        <div class="header-tools">
+          <button type="button" class="tool-btn tool-btn--search" id="open-search-btn" aria-haspopup="dialog" aria-controls="search-dialog">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span>Search</span>
+          </button>
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            <span>Menu</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <div class="container">
+        <ul class="main-nav__list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="admissions.html">Admissions</a></li>
+          <li><a class="nav-link" href="academics.html">Academics</a></li>
+          <li><a class="nav-link" href="news.html" aria-current="page">News</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" hidden>
+    <div class="mobile-drawer__head">
+      <span class="mobile-drawer__title">Navigation</span>
+      <button type="button" class="close-btn" id="drawer-close">Close</button>
+    </div>
+    <ul class="mobile-drawer__list">
+      <li><a href="index.html" class="drawer-link">Home</a></li>
+      <li><a href="admissions.html" class="drawer-link">Admissions</a></li>
+      <li><a href="academics.html" class="drawer-link">Academics</a></li>
+      <li><a href="news.html" class="drawer-link" aria-current="page">News</a></li>
+      <li><a href="about.html" class="drawer-link">About</a></li>
+      <li><a href="contact.html" class="drawer-link">Contact</a></li>
+    </ul>
+    <div class="mobile-drawer__foot">
+      <a href="tel:+63286431014" class="drawer-contact">Call (02) 8643-1014</a>
+      <a href="mailto:inquiry@plpasig.edu.ph" class="drawer-contact">Email inquiry@plpasig.edu.ph</a>
+    </div>
+  </nav>
+
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-dialog-title">
+    <div class="search-dialog__panel">
+      <div class="search-dialog__head">
+        <h2 id="search-dialog-title">Search Campus</h2>
+        <button type="button" class="close-btn" id="close-search-btn">Close</button>
+      </div>
+      <div class="search-dialog__field">
+        <label for="campus-search-input">Find a college, degree, admission requirement, policy, or office</label>
+        <input type="search" id="campus-search-input" placeholder="Try Nursing, BSCS, LET, Residency, Privacy, or Map" autocomplete="off">
+      </div>
+      <p class="search-dialog__status" id="search-status" aria-live="polite">Showing all campus pages.</p>
+      <ul class="search-results" id="search-results"></ul>
+      <div class="empty-state" id="search-empty" hidden>
+        <p class="empty-state__title">No matching pages found.</p>
+        <p class="empty-state__body">Try searching Nursing, Computer Studies, Engineering, or Admissions.</p>
+        <button type="button" class="btn btn--outline" id="reset-search-btn">Clear Search</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="article-dialog" id="article-dialog" aria-labelledby="art-title">
+    <div class="article-dialog__wrap">
+      <div class="article-dialog__head">
+        <div>
+          <p class="kicker" id="art-badge">Education</p>
+          <h2 id="art-title">Story Title</h2>
+          <p class="filter-status art-date" id="art-date">Date</p>
+        </div>
+        <button type="button" class="close-btn" id="close-article-btn">Close</button>
+      </div>
+      <img class="article-dialog__img" id="art-img" src="assets/news-let.webp" alt="" width="500" height="350">
+      <p id="art-lead"></p>
+      <div class="stat-strip" id="art-stats"></div>
+      <ul class="article-dialog__list" id="art-list"></ul>
+      <div class="about-actions">
+        <a class="btn btn--emerald" id="art-college-link" href="academics.html">Explore College</a>
+        <a class="btn btn--outline" href="admissions.html">Admissions Guide</a>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-banner" aria-labelledby="page-heading">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="breadcrumb__sep" aria-hidden="true">/</li>
+            <li aria-current="page">News</li>
+          </ol>
+        </nav>
+        <h1 id="page-heading">News &amp; Campus Advisories</h1>
+        <p class="page-banner__lead">
+          Verified board exam achievements, topnotchers, and active notices from university offices.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="latest-news" aria-labelledby="news-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="news-heading">Recent Stories</h2>
+          <a class="text-link" href="#advisories">Jump to campus advisories &rarr;</a>
+        </div>
+
+        <div class="news-filter-bar" role="group" aria-label="Filter stories by college">
+          <button type="button" class="chip-btn" data-news-filter="all" aria-pressed="true">All Stories</button>
+          <button type="button" class="chip-btn" data-news-filter="coed" aria-pressed="false">Education</button>
+          <button type="button" class="chip-btn" data-news-filter="cba" aria-pressed="false">Accountancy</button>
+          <button type="button" class="chip-btn" data-news-filter="coe" aria-pressed="false">Engineering</button>
+        </div>
+
+        <div class="news-grid">
+          <article class="news-card" id="story-let" data-news-cat="coed">
+            <div class="news-card__img-link">
+              <img src="assets/news-let.webp" alt="Congratulations New PLP Teachers September 2026 LET passers banner" width="500" height="350" decoding="async" fetchpriority="high">
+            </div>
+            <div class="news-card__body">
+              <div class="news-card__meta"><span>Education</span><span>Nov 26, 2026</span></div>
+              <h3>Congratulations, New PLP Teachers!</h3>
+              <p>179 newly licensed teachers (95.00% Secondary, 88.46% Elementary) and 4 national topnotchers in the September 2026 LET.</p>
+              <button type="button" class="news-card__cta-btn" data-story="let">Read full LET story</button>
+            </div>
+          </article>
+
+          <article class="news-card" id="story-cpa" data-news-cat="cba">
+            <div class="news-card__img-link">
+              <img src="assets/news-cpa.webp" alt="PLP College of Business and Accountancy banner congratulating six newly licensed CPAs" width="500" height="350" decoding="async">
+            </div>
+            <div class="news-card__body">
+              <div class="news-card__meta"><span>Accountancy</span><span>Nov 5, 2026</span></div>
+              <h3>Six Newly Licensed Certified Public Accountants</h3>
+              <p>Six BS Accountancy graduates passed the October 2026 CPALE (22.22% overall rate), including four first-time examinees.</p>
+              <button type="button" class="news-card__cta-btn" data-story="cpa">Read full CPA story</button>
+            </div>
+          </article>
+
+          <article class="news-card" id="story-ece" data-news-cat="coe">
+            <div class="news-card__img-link">
+              <img src="assets/news-ece.webp" alt="PLP College of Engineering banner honoring newly licensed Electronics Engineers" width="500" height="350" decoding="async">
+            </div>
+            <div class="news-card__body">
+              <div class="news-card__meta"><span>Engineering</span><span>Oct 24, 2026</span></div>
+              <h3>Tanglaw ng Tagumpay, Inhinyerong Pasigueño!</h3>
+              <p>Ranked 1st nationwide in ECTLE (100% first-timers, 2nd place topnotcher Albert M. Suson) and 3rd nationwide in EELE (80%).</p>
+              <button type="button" class="news-card__cta-btn" data-story="ece">Read full ECE story</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--mint" id="advisories" aria-labelledby="advisories-heading">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="advisories-heading">Campus Advisories</h2>
+          <a class="text-link" href="admissions.html">Admissions guide &rarr;</a>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter advisories by campus office">
+          <button type="button" class="chip-btn" data-adv-filter="all" aria-pressed="true">All Notices</button>
+          <button type="button" class="chip-btn" data-adv-filter="admissions" aria-pressed="false">Admissions</button>
+          <button type="button" class="chip-btn" data-adv-filter="registrar" aria-pressed="false">Registrar</button>
+          <button type="button" class="chip-btn" data-adv-filter="scholarships" aria-pressed="false">Scholarships</button>
+          <button type="button" class="chip-btn" data-adv-filter="events" aria-pressed="false">Events</button>
+        </div>
+
+        <p class="filter-status" id="advisories-count" aria-live="polite">Showing 3 active notices.</p>
+
+        <div class="notice-stack" data-reveal>
+          <article class="notice-card" data-adv-cat="admissions">
+            <span class="notice-badge">Admissions</span>
+            <h3>Freshman Requirements &amp; 5-Year Pasig Residency</h3>
+            <p>Incoming freshman applicants need at least 80% GWA and proof of 5 consecutive years of Pasig residency prior to screening.</p>
+            <details class="notice-details">
+              <summary>View checklist &amp; steps</summary>
+              <ul>
+                <li><a href="admissions.html#steps">Review the 4-Step Freshman Application Guide</a></li>
+                <li><a href="admissions.html#forms">Inspect the Complete Documentary Checklist</a></li>
+                <li>Call <a href="tel:+63286431014">(02) 8643-1014</a> or <a href="contact.html?office=Office+of+Admission">inquire online</a>.</li>
+              </ul>
+            </details>
+          </article>
+
+          <article class="notice-card" data-adv-cat="registrar">
+            <span class="notice-badge">Registrar</span>
+            <h3>Enrollment Validation &amp; Certificate of Registration (COR)</h3>
+            <p>Qualified scholars present original credentials to the Registrar, undergo college advising, encode in UIS, and claim their COR.</p>
+            <details class="notice-details">
+              <summary>View enrollment workflow &amp; manual</summary>
+              <ul>
+                <li><a href="admissions.html#registrar">Read the 4-Step Registrar Enrollment Workflow</a></li>
+                <li><a href="about.html#policies">Review Student Manual &amp; Conduct Highlights</a></li>
+              </ul>
+            </details>
+          </article>
+
+          <article class="notice-card" data-adv-cat="scholarships">
+            <span class="notice-badge">Scholarships</span>
+            <h3>CHED UniFAST Free Higher Education (RA 10931)</h3>
+            <p>Qualified Filipino undergraduate scholars at PLP receive tuition and fee coverage under RA 10931 and Pasig City scholar grants.</p>
+            <details class="notice-details">
+              <summary>View scholarship details</summary>
+              <ul>
+                <li><a href="admissions.html#scholarships">Read CHED UniFAST &amp; University Grants Overview</a></li>
+                <li><a href="contact.html?office=Scholarship">Contact Scholarship &amp; Grants Office</a></li>
+              </ul>
+            </details>
+          </article>
+        </div>
+
+        <div class="empty-state" id="advisories-empty" hidden>
+          <p class="empty-state__title">No public campus events scheduled right now.</p>
+          <p class="empty-state__body">Check our Official Facebook page or contact the campus office for upcoming university dates.</p>
+          <button type="button" class="btn btn--outline" id="reset-advisories-btn">Show All Notices</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand-row">
+            <img src="assets/plp-seal.webp" alt="" width="42" height="42" loading="lazy" decoding="async">
+            <p class="footer-brand">Contact Us</p>
+          </div>
+          <p class="footer-text">12-B Alcalde Jose, Kapasigan, Pasig, 1600 Metro Manila</p>
+          <p class="footer-text">Tel: <a href="tel:+63286431014">(02) 8643-1014</a><br>Email: <a href="mailto:inquiry@plpasig.edu.ph">inquiry@plpasig.edu.ph</a></p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/pamantasannglungsodngpasig" target="_blank" rel="noopener noreferrer">Official Facebook</a>
+            <a href="https://www.youtube.com/@pamantasannglungsodngpasig8829" target="_blank" rel="noopener noreferrer">Official YouTube</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Explore</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="news.html">News &amp; Advisories</a></li>
+            <li><a href="about.html">About &amp; Seals</a></li>
+            <li><a href="contact.html">Contact &amp; Map</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">University Resources</p>
+          <ul class="footer-links">
+            <li><a href="downloads/PLP-Freshman-Admission-Checklist.pdf" download>Admission Checklist (PDF)</a></li>
+            <li><a href="downloads/PLP-Transferee-Enrollment-Guide.pdf" download>Registrar &amp; Transferee Guide (PDF)</a></li>
+            <li><a href="downloads/PLP-Student-Handbook-Summary.pdf" download>Student Handbook Summary (PDF)</a></li>
+            <li><a href="admissions.html#scholarships">CHED UniFAST &amp; Grants</a></li>
+            <li><a href="about.html#policies">Data Privacy &amp; Policies</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Colleges</p>
+          <ul class="footer-links">
+            <li><a href="academics.html?college=con">College of Nursing</a></li>
+            <li><a href="academics.html?college=coe">College of Engineering</a></li>
+            <li><a href="academics.html?college=coed">College of Education</a></li>
+            <li><a href="academics.html?college=ccs">College of Computer Studies</a></li>
+            <li><a href="academics.html?college=cas">College of Arts &amp; Science</a></li>
+            <li><a href="academics.html?college=cba">College of Business &amp; Accountancy</a></li>
+            <li><a href="academics.html?college=chm">College of Hospitality Management</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-disclaimer" role="note">
+        <strong>Educational Purpose Notice:</strong> This website is created for educational purposes only. It is an unofficial modern website concept designed as a proposed redesign for Pamantasan ng Lungsod ng Pasig.
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom__inner">
+        <p>Pamantasan ng Lungsod ng Pasig Website Concept (For Educational Purposes Only)</p>
+        <p>Pasig City, Metro Manila (2026)</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

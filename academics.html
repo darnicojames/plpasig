@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Academics | Pamantasan ng Lungsod ng Pasig</title>
+  <meta name="description" content="Explore all seven colleges, college missions, degree tracks, and licensure highlights at Pamantasan ng Lungsod ng Pasig.">
+  <meta name="theme-color" content="#0A5C2B">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/plp-seal.webp" type="image/webp">
+  <meta property="og:title" content="Academics | Pamantasan ng Lungsod ng Pasig">
+  <meta property="og:description" content="Explore all seven colleges, degree tracks, official emails, mother organizations, and downloadable catalog.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/plp-exterior.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <aside class="side-dock" id="side-dock" aria-label="Government info, Philippine time, and display theme">
+    <button type="button" class="side-dock__tab" id="side-dock-tab" aria-expanded="false" aria-controls="side-dock-panel">
+      <svg class="side-dock__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      <span class="side-dock__tab-text">GOVPH</span>
+    </button>
+    <div class="side-dock__panel" id="side-dock-panel">
+      <div class="side-dock__gov">
+        <a class="gov-badge" href="https://www.gov.ph" target="_blank" rel="noopener noreferrer">GOVPH</a>
+        <span class="side-dock__country">Republic of the Philippines</span>
+      </div>
+      <div class="side-dock__row">
+        <span class="side-dock__label">Philippine Standard Time</span>
+        <time class="side-dock__val" id="pst-clock" datetime="2026-12-13T15:30:00+08:00">Dec 13, 2026, 3:30 PM</time>
+      </div>
+      <div class="side-dock__row">
+        <span class="side-dock__label">Portal Visits</span>
+        <span class="side-dock__val">3,780 Today</span>
+        <span class="side-dock__sub">3,199,003 All-Time Visits</span>
+      </div>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false">
+        <span id="theme-toggle-label">Dark Mode</span>
+      </button>
+    </div>
+  </aside>
+
+  <header class="site-header" id="top">
+    <div class="header-masthead">
+      <div class="container header-masthead__inner">
+        <a class="brand" href="index.html">
+          <img src="assets/plp-seal.webp" alt="" class="brand__seal" width="50" height="50" decoding="async">
+          <span class="brand__text">
+            <span class="brand__title">PAMANTASAN NG LUNGSOD NG PASIG</span>
+            <span class="brand__subtitle">University of Pasig City</span>
+          </span>
+        </a>
+        <div class="header-tools">
+          <button type="button" class="tool-btn tool-btn--search" id="open-search-btn" aria-haspopup="dialog" aria-controls="search-dialog">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span>Search</span>
+          </button>
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            <span>Menu</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <div class="container">
+        <ul class="main-nav__list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="admissions.html">Admissions</a></li>
+          <li><a class="nav-link" href="academics.html" aria-current="page">Academics</a></li>
+          <li><a class="nav-link" href="news.html">News</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" hidden>
+    <div class="mobile-drawer__head">
+      <span class="mobile-drawer__title">Navigation</span>
+      <button type="button" class="close-btn" id="drawer-close">Close</button>
+    </div>
+    <ul class="mobile-drawer__list">
+      <li><a href="index.html" class="drawer-link">Home</a></li>
+      <li><a href="admissions.html" class="drawer-link">Admissions</a></li>
+      <li><a href="academics.html" class="drawer-link" aria-current="page">Academics</a></li>
+      <li><a href="news.html" class="drawer-link">News</a></li>
+      <li><a href="about.html" class="drawer-link">About</a></li>
+      <li><a href="contact.html" class="drawer-link">Contact</a></li>
+    </ul>
+    <div class="mobile-drawer__foot">
+      <a href="tel:+63286431014" class="drawer-contact">Call (02) 8643-1014</a>
+      <a href="mailto:inquiry@plpasig.edu.ph" class="drawer-contact">Email inquiry@plpasig.edu.ph</a>
+    </div>
+  </nav>
+
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-dialog-title">
+    <div class="search-dialog__panel">
+      <div class="search-dialog__head">
+        <h2 id="search-dialog-title">Search Campus</h2>
+        <button type="button" class="close-btn" id="close-search-btn">Close</button>
+      </div>
+      <div class="search-dialog__field">
+        <label for="campus-search-input">Find a college, degree, admission requirement, policy, or office</label>
+        <input type="search" id="campus-search-input" placeholder="Try Nursing, BSCS, LET, Residency, Privacy, or Map" autocomplete="off">
+      </div>
+      <p class="search-dialog__status" id="search-status" aria-live="polite">Showing all campus pages.</p>
+      <ul class="search-results" id="search-results"></ul>
+      <div class="empty-state" id="search-empty" hidden>
+        <p class="empty-state__title">No matching pages found.</p>
+        <p class="empty-state__body">Try searching Nursing, Computer Studies, Engineering, or Admissions.</p>
+        <button type="button" class="btn btn--outline" id="reset-search-btn">Clear Search</button>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-banner" aria-labelledby="page-heading">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="breadcrumb__sep" aria-hidden="true">/</li>
+            <li aria-current="page">Academics</li>
+          </ol>
+        </nav>
+        <h1 id="page-heading">Colleges &amp; Degree Programs</h1>
+        <p class="page-banner__lead">
+          Select any college below to inspect its mission, degree tracks, and national board achievements.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--emerald" id="colleges" aria-labelledby="colleges-heading">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <h2 id="colleges-heading">Choose a College</h2>
+        </div>
+
+        <div class="crest-grid" role="tablist" aria-label="Seven Colleges of PLP">
+          <button type="button" class="crest-card" role="tab" id="tab-coed" data-college="coed" aria-selected="false" aria-controls="college-spotlight">
+            <img src="assets/college-coed.webp" alt="" width="72" height="72" decoding="async">
+            <span class="crest-card__name">Education</span>
+            <span class="crest-card__code">BEEd, BSEd</span>
+          </button>
+          <button type="button" class="crest-card" role="tab" id="tab-cba" data-college="cba" aria-selected="false" aria-controls="college-spotlight">
+            <img src="assets/college-cba.webp" alt="" width="72" height="72" decoding="async">
+            <span class="crest-card__name">Business &amp; Accountancy</span>
+            <span class="crest-card__code">BSA, BSBA</span>
+          </button>
+          <button type="button" class="crest-card" role="tab" id="tab-con" data-college="con" aria-selected="false" aria-controls="college-spotlight">
+            <img src="assets/college-con.webp" alt="" width="72" height="72" decoding="async">
+            <span class="crest-card__name">Nursing</span>
+            <span class="crest-card__code">BSN, MAN</span>
+          </button>
+          <button type="button" class="crest-card" role="tab" id="tab-cas" data-college="cas" aria-selected="false" aria-controls="college-spotlight">
+            <img src="assets/college-cas.webp" alt="" width="72" height="72" decoding="async">
+            <span class="crest-card__name">Arts &amp; Science</span>
+            <span class="crest-card__code">AB Psychology</span>
+          </button>
+          <button type="button" class="crest-card" role="tab" id="tab-chm" data-college="chm" aria-selected="false" aria-controls="college-spotlight">
+            <img src="assets/college-chm.webp" alt="" width="72" height="72" decoding="async">
+            <span class="crest-card__name">Hospitality Management</span>
+            <span class="crest-card__code">BSHM</span>
+          </button>
+          <button type="button" class="crest-card" role="tab" id="tab-ccs" data-college="ccs" aria-selected="true" aria-controls="college-spotlight">
+            <img src="assets/college-ccs.webp" alt="" width="72" height="72" decoding="async">
+            <span class="crest-card__name">Computer Studies</span>
+            <span class="crest-card__code">BSCS, BSIT</span>
+          </button>
+          <button type="button" class="crest-card" role="tab" id="tab-coe" data-college="coe" aria-selected="false" aria-controls="college-spotlight">
+            <img src="assets/college-coe.webp" alt="" width="72" height="72" decoding="async">
+            <span class="crest-card__name">Engineering</span>
+            <span class="crest-card__code">BSECE</span>
+          </button>
+        </div>
+
+        <article class="college-spotlight" id="college-spotlight" role="tabpanel" aria-labelledby="tab-ccs" tabindex="0">
+          <div class="college-spotlight__crest">
+            <img id="spot-img" src="assets/college-ccs.webp" alt="Official seal of the College of Computer Studies" width="118" height="118" decoding="async">
+          </div>
+          <div class="college-spotlight__info">
+            <div class="spot-head">
+              <div>
+                <p class="kicker" id="spot-code">Computing and ICT</p>
+                <h3 id="spot-title">College of Computer Studies</h3>
+              </div>
+              <p id="spot-summary" class="college-spotlight__desc">
+                Develops software engineers, systems analysts, and technopreneurs for Pasig City and the technology sector.
+              </p>
+            </div>
+
+            <div class="spot-highlight">
+              <strong>Key Highlight:</strong> <span id="spot-highlight">Capstone software engineering, web architecture, and supervised industry internships (6th Floor Main Bldg).</span>
+            </div>
+
+            <details class="spot-mission" id="spot-mission-wrap">
+              <summary>College Mission</summary>
+              <p id="spot-mission">To deliver computing education focused on software engineering, ICT research, and technopreneurship.</p>
+            </details>
+
+            <div class="degree-grid" id="spot-degrees">
+              <div class="degree-box">
+                <h4>Bachelor of Science in Computer Science (BSCS)</h4>
+                <p>Software Technology track, algorithms, complex systems, and computing research.</p>
+              </div>
+              <div class="degree-box">
+                <h4>Bachelor of Science in Information Technology (BSIT)</h4>
+                <p>Technopreneurship track, enterprise IT systems, and industry practicum.</p>
+              </div>
+            </div>
+
+            <div class="spot-connect" aria-label="Official college email, mother organization, and social links">
+              <div class="spot-connect__grid">
+                <div class="spot-connect__item">
+                  <span class="spot-connect__lbl">Official Email</span>
+                  <a id="spot-email" href="mailto:comsoc@plpcomputersociety.org">comsoc@plpcomputersociety.org</a>
+                </div>
+                <div class="spot-connect__item">
+                  <span class="spot-connect__lbl">Mother Organization</span>
+                  <span class="spot-connect__val" id="spot-org">PLP Computer Society (PLP COMSOC)</span>
+                </div>
+              </div>
+              <div class="spot-links" id="spot-links">
+                <a class="org-pill" href="https://plpcomputersociety.org" target="_blank" rel="noopener noreferrer">PLP COMSOC Website</a>
+                <a class="org-pill" href="https://www.facebook.com/PLPCOMSOC" target="_blank" rel="noopener noreferrer">PLP COMSOC Facebook</a>
+              </div>
+            </div>
+
+            <div class="college-spotlight__actions">
+              <a class="btn btn--emerald" href="admissions.html#steps">Admission Steps</a>
+              <a class="btn btn--outline" href="contact.html?office=College+Dean">Inquire with College</a>
+              <a class="btn btn--outline btn--download" href="downloads/PLP-Academic-Programs-Catalog.pdf" download>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                <span>Programs Catalog (PDF)</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="programs" aria-labelledby="matrix-heading">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="matrix-heading">Quick Directory</h2>
+          <a class="btn btn--outline btn--download" href="downloads/PLP-Academic-Programs-Catalog.pdf" download>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            <span>Download Full Catalog (PDF)</span>
+          </a>
+        </div>
+
+        <div class="table-wrap" data-reveal>
+          <table class="program-table">
+            <thead>
+              <tr>
+                <th scope="col">College</th>
+                <th scope="col">Degrees</th>
+                <th scope="col">Mother Org &amp; Email</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><button type="button" class="table-jump-btn" data-jump-college="ccs">Computer Studies (CCS)</button></td>
+                <td>BSCS, BSIT</td>
+                <td><strong>PLP COMSOC</strong><br><a href="mailto:comsoc@plpcomputersociety.org">comsoc@plpcomputersociety.org</a></td>
+              </tr>
+              <tr>
+                <td><button type="button" class="table-jump-btn" data-jump-college="coe">Engineering (COE)</button></td>
+                <td>BS Electronics Engineering (BSECE)</td>
+                <td><strong>IECEP PLP Chapter</strong><br><a href="mailto:inquiry@plpasig.edu.ph">inquiry@plpasig.edu.ph</a></td>
+              </tr>
+              <tr>
+                <td><button type="button" class="table-jump-btn" data-jump-college="con">Nursing (CON)</button></td>
+                <td>BS Nursing (BSN), MAN</td>
+                <td><strong>PLP Student Nurses' Council</strong><br><a href="mailto:con@plpasig.edu.ph">con@plpasig.edu.ph</a></td>
+              </tr>
+              <tr>
+                <td><button type="button" class="table-jump-btn" data-jump-college="coed">Education (COED)</button></td>
+                <td>BEEd, BSEd (English, Filipino, Math)</td>
+                <td><strong>PLP Educators Circle</strong><br><a href="mailto:inquiry@plpasig.edu.ph">inquiry@plpasig.edu.ph</a></td>
+              </tr>
+              <tr>
+                <td><button type="button" class="table-jump-btn" data-jump-college="cba">Business &amp; Accountancy (CBA)</button></td>
+                <td>BSA, BSBA (Marketing, Entrepreneurship)</td>
+                <td><strong>JPIA PLP Chapter</strong><br><a href="mailto:cba@plpasig.edu.ph">cba@plpasig.edu.ph</a></td>
+              </tr>
+              <tr>
+                <td><button type="button" class="table-jump-btn" data-jump-college="cas">Arts &amp; Science (CAS)</button></td>
+                <td>AB Psychology, Gen Ed Core</td>
+                <td><strong>PLP Psychological Society</strong><br><a href="mailto:cas@plpasig.edu.ph">cas@plpasig.edu.ph</a></td>
+              </tr>
+              <tr>
+                <td><button type="button" class="table-jump-btn" data-jump-college="chm">Hospitality Mgmt (CHM)</button></td>
+                <td>BS Hospitality Management (BSHM)</td>
+                <td><strong>CHM Student Council</strong><br><a href="mailto:inquiry@plpasig.edu.ph">inquiry@plpasig.edu.ph</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--mint" id="campus-orgs" aria-labelledby="orgs-heading">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="orgs-heading">Official Pages &amp; Student Organizations</h2>
+          <a class="text-link" href="admissions.html#campus-life">Student support offices &rarr;</a>
+        </div>
+
+        <div class="org-directory" data-reveal>
+          <article class="org-card">
+            <span class="office-card__meta">University Main Page</span>
+            <h3>Pamantasan ng Lungsod ng Pasig</h3>
+            <p>Official university Facebook announcements, advisories, and public notices.</p>
+            <div class="spot-links">
+              <a class="org-pill" href="https://www.facebook.com/pamantasannglungsodngpasig" target="_blank" rel="noopener noreferrer">Official Facebook</a>
+              <a class="org-pill" href="https://www.youtube.com/@pamantasannglungsodngpasig8829" target="_blank" rel="noopener noreferrer">Official YouTube</a>
+            </div>
+          </article>
+
+          <article class="org-card">
+            <span class="office-card__meta">Apex Student Governance</span>
+            <h3>PLP Supreme Student Council (PSSC)</h3>
+            <p>Central student government representing all seven colleges under OSAS.</p>
+            <div class="spot-links">
+              <a class="org-pill" href="mailto:pssc@plpasig.edu.ph">pssc@plpasig.edu.ph</a>
+              <a class="org-pill" href="https://www.facebook.com/search/pages/?q=PLP+Supreme+Student+Council" target="_blank" rel="noopener noreferrer">Find on Facebook</a>
+            </div>
+          </article>
+
+          <article class="org-card">
+            <span class="office-card__meta">Computer Studies Mother Org</span>
+            <h3>PLP Computer Society (PLP COMSOC)</h3>
+            <p>Student technical organization at the 6th Floor, Main Building.</p>
+            <div class="spot-links">
+              <a class="org-pill" href="https://plpcomputersociety.org" target="_blank" rel="noopener noreferrer">plpcomputersociety.org</a>
+              <a class="org-pill" href="https://www.facebook.com/PLPCOMSOC" target="_blank" rel="noopener noreferrer">Facebook (@PLPCOMSOC)</a>
+            </div>
+          </article>
+
+          <article class="org-card">
+            <span class="office-card__meta">Official Student Press</span>
+            <h3>The Lundayan Student Publication</h3>
+            <p>Independent student journalism covering campus milestones and Pasig community news.</p>
+            <div class="spot-links">
+              <a class="org-pill" href="https://www.facebook.com/search/pages/?q=The+Lundayan+Student+Publication" target="_blank" rel="noopener noreferrer">Find Lundayan on Facebook</a>
+            </div>
+          </article>
+
+          <article class="org-card">
+            <span class="office-card__meta">2nd Floor Main Building</span>
+            <h3>PLP Library Services</h3>
+            <p>Chat a Librarian and Document Delivery support for research and theses.</p>
+            <div class="spot-links">
+              <a class="org-pill" href="mailto:library@plpasig.edu.ph">library@plpasig.edu.ph</a>
+              <a class="org-pill" href="https://www.facebook.com/PAMANTASANNGLUNGSODNGPASIGLIBRARY" target="_blank" rel="noopener noreferrer">Library Facebook</a>
+            </div>
+          </article>
+
+          <article class="org-card">
+            <span class="office-card__meta">Cultural &amp; Arts Groups</span>
+            <h3>Himig Chorale &amp; Pasigyaw Dance Troupe</h3>
+            <p>Official university performing arts groups accredited under OSAS (<a href="mailto:sas@plpasig.edu.ph">sas@plpasig.edu.ph</a>).</p>
+            <div class="spot-links">
+              <a class="org-pill" href="downloads/PLP-Student-Handbook-Summary.pdf" download>Student Handbook (PDF)</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand-row">
+            <img src="assets/plp-seal.webp" alt="" width="42" height="42" loading="lazy" decoding="async">
+            <p class="footer-brand">Contact Us</p>
+          </div>
+          <p class="footer-text">12-B Alcalde Jose, Kapasigan, Pasig, 1600 Metro Manila</p>
+          <p class="footer-text">Tel: <a href="tel:+63286431014">(02) 8643-1014</a><br>Email: <a href="mailto:inquiry@plpasig.edu.ph">inquiry@plpasig.edu.ph</a></p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/pamantasannglungsodngpasig" target="_blank" rel="noopener noreferrer">Official Facebook</a>
+            <a href="https://www.youtube.com/@pamantasannglungsodngpasig8829" target="_blank" rel="noopener noreferrer">Official YouTube</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Explore</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="news.html">News &amp; Advisories</a></li>
+            <li><a href="about.html">About &amp; Seals</a></li>
+            <li><a href="contact.html">Contact &amp; Map</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">University Resources</p>
+          <ul class="footer-links">
+            <li><a href="downloads/PLP-Freshman-Admission-Checklist.pdf" download>Admission Checklist (PDF)</a></li>
+            <li><a href="downloads/PLP-Transferee-Enrollment-Guide.pdf" download>Registrar &amp; Transferee Guide (PDF)</a></li>
+            <li><a href="downloads/PLP-Student-Handbook-Summary.pdf" download>Student Handbook Summary (PDF)</a></li>
+            <li><a href="admissions.html#scholarships">CHED UniFAST &amp; Grants</a></li>
+            <li><a href="about.html#policies">Data Privacy &amp; Policies</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Colleges</p>
+          <ul class="footer-links">
+            <li><a href="academics.html?college=con">College of Nursing</a></li>
+            <li><a href="academics.html?college=coe">College of Engineering</a></li>
+            <li><a href="academics.html?college=coed">College of Education</a></li>
+            <li><a href="academics.html?college=ccs">College of Computer Studies</a></li>
+            <li><a href="academics.html?college=cas">College of Arts &amp; Science</a></li>
+            <li><a href="academics.html?college=cba">College of Business &amp; Accountancy</a></li>
+            <li><a href="academics.html?college=chm">College of Hospitality Management</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-disclaimer" role="note">
+        <strong>Educational Purpose Notice:</strong> This website is created for educational purposes only. It is an unofficial modern website concept designed as a proposed redesign for Pamantasan ng Lungsod ng Pasig.
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom__inner">
+        <p>Pamantasan ng Lungsod ng Pasig Website Concept (For Educational Purposes Only)</p>
+        <p>Pasig City, Metro Manila (2026)</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

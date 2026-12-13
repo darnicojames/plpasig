@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>About | Pamantasan ng Lungsod ng Pasig</title>
+  <meta name="description" content="Founding history (March 15, 1999), Mission, Vision, Core Values, University President, Board of Regents, Data Privacy Policy, Student Manual, and ISO 9001 seals of Pamantasan ng Lungsod ng Pasig.">
+  <meta name="theme-color" content="#0A5C2B">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/plp-seal.webp" type="image/webp">
+  <meta property="og:title" content="About | Pamantasan ng Lungsod ng Pasig">
+  <meta property="og:description" content="Charter heritage, leadership, Data Privacy Notice, Student Handbook PDF, and ISO 9001 seals.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/plp-campus.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <aside class="side-dock" id="side-dock" aria-label="Government info, Philippine time, and display theme">
+    <button type="button" class="side-dock__tab" id="side-dock-tab" aria-expanded="false" aria-controls="side-dock-panel">
+      <svg class="side-dock__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      <span class="side-dock__tab-text">GOVPH</span>
+    </button>
+    <div class="side-dock__panel" id="side-dock-panel">
+      <div class="side-dock__gov">
+        <a class="gov-badge" href="https://www.gov.ph" target="_blank" rel="noopener noreferrer">GOVPH</a>
+        <span class="side-dock__country">Republic of the Philippines</span>
+      </div>
+      <div class="side-dock__row">
+        <span class="side-dock__label">Philippine Standard Time</span>
+        <time class="side-dock__val" id="pst-clock" datetime="2026-12-13T15:30:00+08:00">Dec 13, 2026, 3:30 PM</time>
+      </div>
+      <div class="side-dock__row">
+        <span class="side-dock__label">Portal Visits</span>
+        <span class="side-dock__val">3,780 Today</span>
+        <span class="side-dock__sub">3,199,003 All-Time Visits</span>
+      </div>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false">
+        <span id="theme-toggle-label">Dark Mode</span>
+      </button>
+    </div>
+  </aside>
+
+  <header class="site-header" id="top">
+    <div class="header-masthead">
+      <div class="container header-masthead__inner">
+        <a class="brand" href="index.html">
+          <img src="assets/plp-seal.webp" alt="" class="brand__seal" width="50" height="50" decoding="async">
+          <span class="brand__text">
+            <span class="brand__title">PAMANTASAN NG LUNGSOD NG PASIG</span>
+            <span class="brand__subtitle">University of Pasig City</span>
+          </span>
+        </a>
+        <div class="header-tools">
+          <button type="button" class="tool-btn tool-btn--search" id="open-search-btn" aria-haspopup="dialog" aria-controls="search-dialog">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span>Search</span>
+          </button>
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            <span>Menu</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <div class="container">
+        <ul class="main-nav__list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="admissions.html">Admissions</a></li>
+          <li><a class="nav-link" href="academics.html">Academics</a></li>
+          <li><a class="nav-link" href="news.html">News</a></li>
+          <li><a class="nav-link" href="about.html" aria-current="page">About</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" hidden>
+    <div class="mobile-drawer__head">
+      <span class="mobile-drawer__title">Navigation</span>
+      <button type="button" class="close-btn" id="drawer-close">Close</button>
+    </div>
+    <ul class="mobile-drawer__list">
+      <li><a href="index.html" class="drawer-link">Home</a></li>
+      <li><a href="admissions.html" class="drawer-link">Admissions</a></li>
+      <li><a href="academics.html" class="drawer-link">Academics</a></li>
+      <li><a href="news.html" class="drawer-link">News</a></li>
+      <li><a href="about.html" class="drawer-link" aria-current="page">About</a></li>
+      <li><a href="contact.html" class="drawer-link">Contact</a></li>
+    </ul>
+    <div class="mobile-drawer__foot">
+      <a href="tel:+63286431014" class="drawer-contact">Call (02) 8643-1014</a>
+      <a href="mailto:inquiry@plpasig.edu.ph" class="drawer-contact">Email inquiry@plpasig.edu.ph</a>
+    </div>
+  </nav>
+
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-dialog-title">
+    <div class="search-dialog__panel">
+      <div class="search-dialog__head">
+        <h2 id="search-dialog-title">Search Campus</h2>
+        <button type="button" class="close-btn" id="close-search-btn">Close</button>
+      </div>
+      <div class="search-dialog__field">
+        <label for="campus-search-input">Find a college, degree, admission requirement, policy, or office</label>
+        <input type="search" id="campus-search-input" placeholder="Try Nursing, BSCS, LET, Residency, Privacy, or Map" autocomplete="off">
+      </div>
+      <p class="search-dialog__status" id="search-status" aria-live="polite">Showing all campus pages.</p>
+      <ul class="search-results" id="search-results"></ul>
+      <div class="empty-state" id="search-empty" hidden>
+        <p class="empty-state__title">No matching pages found.</p>
+        <p class="empty-state__body">Try searching Nursing, Computer Studies, Engineering, or Admissions.</p>
+        <button type="button" class="btn btn--outline" id="reset-search-btn">Clear Search</button>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-banner" aria-labelledby="page-heading">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="breadcrumb__sep" aria-hidden="true">/</li>
+            <li aria-current="page">About</li>
+          </ol>
+        </nav>
+        <h1 id="page-heading">About Pamantasan ng Lungsod ng Pasig</h1>
+        <p class="page-banner__lead">
+          Chartered March 15, 1999 to bring accessible, quality public higher education to every Pasig City family.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="heritage-heading">
+      <div class="container about-layout">
+        <figure class="about-media">
+          <img src="assets/plp-campus.webp" alt="Aerial view of the Pamantasan ng Lungsod ng Pasig campus in Kapasigan, Pasig City" width="768" height="557" decoding="async" fetchpriority="high">
+          <figcaption>12-B Alcalde Jose, Kapasigan, Pasig City</figcaption>
+        </figure>
+
+        <div class="about-copy">
+          <h2 id="heritage-heading">Edukasyon para sa Sarili, Pamilya at Bayan</h2>
+
+          <div class="about-tabs" role="tablist" aria-label="University history, mission, vision, and values">
+            <button type="button" class="about-tab" role="tab" data-about="history" aria-selected="true" tabindex="0">History</button>
+            <button type="button" class="about-tab" role="tab" data-about="mission" aria-selected="false" tabindex="-1">Mission</button>
+            <button type="button" class="about-tab" role="tab" data-about="vision" aria-selected="false" tabindex="-1">Vision</button>
+            <button type="button" class="about-tab" role="tab" data-about="values" aria-selected="false" tabindex="-1">Core Values</button>
+          </div>
+
+          <div class="about-panel" id="about-panel" role="tabpanel" aria-live="polite">
+            <h3 id="about-panel-title">Founded March 15, 1999 (Ordinance No. 11)</h3>
+            <p id="about-panel-body">
+              On March 15, 1999, the Sangguniang Panlungsod ng Pasig enacted Ordinance No. 11, Series of 1999 establishing Pamantasan ng Lungsod ng Pasig under Article III, Sections 447, 458, and 468 of the Local Government Code of 1991 (R.A. 7160). Conceived under former Mayor Vicente P. Eusebio on the vision that the city serves as the campus, PLP received CHED authority and formally opened classes on June 14, 2000.
+            </p>
+          </div>
+
+          <div class="about-actions">
+            <a class="btn btn--emerald" href="academics.html">Explore All 7 Colleges</a>
+            <a class="btn btn--outline" href="#governance">Leadership &amp; Governance</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--mint" id="governance" aria-labelledby="governance-heading">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="governance-heading">Leadership &amp; Governance</h2>
+          <a class="text-link" href="contact.html">Contact university offices &rarr;</a>
+        </div>
+
+        <div class="policy-grid" data-reveal>
+          <article class="policy-card">
+            <span class="policy-card__tag">Office of the President</span>
+            <h3>Message from Dr. Glicerio M. Maningas</h3>
+            <p>University leadership centers every academic initiative on PLP's enduring motto: "Edukasyon Para sa Sarili, Pamilya at Bayan."</p>
+            <ul>
+              <li>Advances CHED-aligned curriculum quality and licensure readiness across all seven colleges.</li>
+              <li>Builds city and industry partnerships supporting entrepreneurship, employability, and community service.</li>
+              <li>Official Facebook Updates: <a href="https://www.facebook.com/pamantasannglungsodngpasig" target="_blank" rel="noopener noreferrer">facebook.com/pamantasannglungsodngpasig</a></li>
+            </ul>
+          </article>
+
+          <article class="policy-card">
+            <span class="policy-card__tag">Chartered Governing Body</span>
+            <h3>Board of Regents &amp; Student Governance</h3>
+            <p>As a chartered local university, policy-making authority is vested in the PLP Board of Regents chaired by Pasig City Mayor Hon. Victor Ma. Regis "Vico" N. Sotto.</p>
+            <ul>
+              <li>Sets institutional charter direction, budget appropriations, and academic standards.</li>
+              <li>Student voice is represented by the PLP Supreme Student Council (<a href="mailto:pssc@plpasig.edu.ph">pssc@plpasig.edu.ph</a>).</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="policies" aria-labelledby="policies-heading">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="policies-heading">University Policies &amp; Student Handbook</h2>
+          <a class="text-link" href="admissions.html#scholarships">CHED UniFAST &amp; Grants &rarr;</a>
+        </div>
+
+        <div class="policy-grid" data-reveal>
+          <article class="policy-card">
+            <span class="policy-card__tag">Republic Act No. 10173</span>
+            <h3>Data Privacy Policy</h3>
+            <p>Pamantasan ng Lungsod ng Pasig upholds the Philippine Data Privacy Act of 2012 and maintains National Privacy Commission (NPC) registration for all student, faculty, and applicant records.</p>
+            <ul>
+              <li>Personal and academic records are collected strictly for admission evaluation, enrollment, scholarship verification, and official registrar documentation.</li>
+              <li>Access is restricted to authorized campus personnel with proper institutional safeguards and consent controls.</li>
+            </ul>
+            <div class="about-actions mt-sm">
+              <a class="btn btn--outline btn--download" href="downloads/PLP-Data-Privacy-Notice-RA10173.pdf" download>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                <span>Data Privacy Notice (PDF)</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="policy-card">
+            <span class="policy-card__tag">Academic &amp; Conduct Standards</span>
+            <h3>Student Handbook Summary</h3>
+            <p>Outlines student rights, responsibilities, academic retention rules, and campus conduct guidelines administered with OSAS (<a href="mailto:sas@plpasig.edu.ph">sas@plpasig.edu.ph</a>) and the Registrar.</p>
+            <ul>
+              <li><strong>Enrollment &amp; Attendance:</strong> Official enrollment requires a validated Certificate of Registration (COR) and compliance with college attendance policies.</li>
+              <li><strong>Academic Integrity &amp; Conduct:</strong> Scholars observe proper campus ID display, ethical scholarship, and Safe Spaces Act (RA 11313) respect guidelines.</li>
+            </ul>
+            <div class="about-actions mt-sm">
+              <a class="btn btn--emerald btn--download" href="downloads/PLP-Student-Handbook-Summary.pdf" download>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                <span>Download Student Handbook (PDF)</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--mint" id="seals" aria-labelledby="seals-heading">
+      <div class="container">
+        <div class="seals-head" data-reveal>
+          <h2 id="seals-heading">Official Seals &amp; ISO 9001 Accreditation</h2>
+          <p class="section__desc mx-auto">
+            Committed to public transparency, good local governance, NPC data protection, and SOCOTEC ISO 9001 Quality Management (Certificate No. SCP000388Q).
+          </p>
+        </div>
+
+        <ul class="seals-grid" data-reveal>
+          <li>
+            <a class="seal-tile" href="#policies">
+              <img src="assets/seal-transparency.webp" alt="Philippine Transparency Seal" width="86" height="80" loading="lazy" decoding="async">
+              <span>Transparency Seal</span>
+            </a>
+          </li>
+          <li>
+            <a class="seal-tile" href="https://www.foi.gov.ph/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/seal-foi.webp" alt="Freedom of Information Philippines" width="112" height="111" loading="lazy" decoding="async">
+              <span>Freedom of Information</span>
+            </a>
+          </li>
+          <li>
+            <a class="seal-tile" href="https://www.pasigcity.gov.ph/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/seal-pasig.webp" alt="City Government of Pasig" width="92" height="65" loading="lazy" decoding="async">
+              <span>City of Pasig</span>
+            </a>
+          </li>
+          <li>
+            <a class="seal-tile" href="#policies">
+              <img src="assets/seal-npc.webp" alt="NPC Data Privacy Registered Seal" width="64" height="105" loading="lazy" decoding="async">
+              <span>NPC Data Privacy</span>
+            </a>
+          </li>
+          <li>
+            <a class="seal-tile" href="#governance">
+              <img src="assets/seal-iso.webp" alt="SOCOTEC ISO 9001 Certificate SCP000388Q" width="98" height="127" loading="lazy" decoding="async">
+              <span>ISO 9001 (SCP000388Q)</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand-row">
+            <img src="assets/plp-seal.webp" alt="" width="42" height="42" loading="lazy" decoding="async">
+            <p class="footer-brand">Contact Us</p>
+          </div>
+          <p class="footer-text">12-B Alcalde Jose, Kapasigan, Pasig, 1600 Metro Manila</p>
+          <p class="footer-text">Tel: <a href="tel:+63286431014">(02) 8643-1014</a><br>Email: <a href="mailto:inquiry@plpasig.edu.ph">inquiry@plpasig.edu.ph</a></p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/pamantasannglungsodngpasig" target="_blank" rel="noopener noreferrer">Official Facebook</a>
+            <a href="https://www.youtube.com/@pamantasannglungsodngpasig8829" target="_blank" rel="noopener noreferrer">Official YouTube</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Explore</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="news.html">News &amp; Advisories</a></li>
+            <li><a href="about.html">About &amp; Seals</a></li>
+            <li><a href="contact.html">Contact &amp; Map</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">University Resources</p>
+          <ul class="footer-links">
+            <li><a href="downloads/PLP-Freshman-Admission-Checklist.pdf" download>Admission Checklist (PDF)</a></li>
+            <li><a href="downloads/PLP-Transferee-Enrollment-Guide.pdf" download>Registrar &amp; Transferee Guide (PDF)</a></li>
+            <li><a href="downloads/PLP-Student-Handbook-Summary.pdf" download>Student Handbook Summary (PDF)</a></li>
+            <li><a href="admissions.html#scholarships">CHED UniFAST &amp; Grants</a></li>
+            <li><a href="about.html#policies">Data Privacy &amp; Policies</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Colleges</p>
+          <ul class="footer-links">
+            <li><a href="academics.html?college=con">College of Nursing</a></li>
+            <li><a href="academics.html?college=coe">College of Engineering</a></li>
+            <li><a href="academics.html?college=coed">College of Education</a></li>
+            <li><a href="academics.html?college=ccs">College of Computer Studies</a></li>
+            <li><a href="academics.html?college=cas">College of Arts &amp; Science</a></li>
+            <li><a href="academics.html?college=cba">College of Business &amp; Accountancy</a></li>
+            <li><a href="academics.html?college=chm">College of Hospitality Management</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-disclaimer" role="note">
+        <strong>Educational Purpose Notice:</strong> This website is created for educational purposes only. It is an unofficial modern website concept designed as a proposed redesign for Pamantasan ng Lungsod ng Pasig.
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom__inner">
+        <p>Pamantasan ng Lungsod ng Pasig Website Concept (For Educational Purposes Only)</p>
+        <p>Pasig City, Metro Manila (2026)</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
